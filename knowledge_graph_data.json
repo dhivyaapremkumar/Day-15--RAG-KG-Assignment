@@ -1,0 +1,383 @@
+[
+    {
+        "nodes": [
+            {
+                "id": "1",
+                "type": "Scheme",
+                "name": "Training to Farmers"
+            },
+            {
+                "id": "2",
+                "type": "Scheme",
+                "name": "Production of Foundation and Certified Seeds"
+            },
+            {
+                "id": "3",
+                "type": "Scheme",
+                "name": "Distribution of Nuclear Poly Hedrosis Virus"
+            },
+            {
+                "id": "4",
+                "type": "Scheme",
+                "name": "Distribution of Rhizobium Packets - Oilseeds"
+            },
+            {
+                "id": "5",
+                "type": "Scheme",
+                "name": "Livelihood activities for asset less persons-2012"
+            },
+            {
+                "id": "6",
+                "type": "Scheme",
+                "name": "Infrastructure subsidy for Privately Developed Industrial Estates"
+            },
+            {
+                "id": "7",
+                "type": "Scheme",
+                "name": "Production of Foundation Seeds"
+            },
+            {
+                "id": "8",
+                "type": "Scheme",
+                "name": "Distribution of Gypsum"
+            },
+            {
+                "id": "9",
+                "type": "Scheme",
+                "name": "Distribution of manually operated Plant Protection Equipment"
+            },
+            {
+                "id": "10",
+                "type": "Scheme",
+                "name": "Pipes carrying water from source to field - Pulses ISPOM"
+            },
+            {
+                "id": "11",
+                "type": "Scheme",
+                "name": "Technology Development Fund for evolving cleaner and/or energy efficient or IT enabled technologies for Micro, Small & Medium Manufacturing Sector"
+            },
+            {
+                "id": "12",
+                "type": "Scheme",
+                "name": "Distribution of Rhizobium"
+            },
+            {
+                "id": "13",
+                "type": "Scheme",
+                "name": "Distribution of Soil Health card"
+            },
+            {
+                "id": "14",
+                "type": "Scheme",
+                "name": "Rebate/ Reimbursement of Stamp duty & Registration charges for Micro and Small Enterprises"
+            },
+            {
+                "id": "15",
+                "type": "Scheme",
+                "name": "Training of Farmers on Pulses Production Technologies"
+            },
+            {
+                "id": "16",
+                "type": "Scheme",
+                "name": "Subsidy on assessed Value Added Tax (VAT)"
+            },
+            {
+                "id": "17",
+                "type": "Scheme",
+                "name": "Distribution of Certified seeds - Oil Seeds"
+            },
+            {
+                "id": "18",
+                "type": "Scheme",
+                "name": "Under Integrated Scheme for Oilseeds, Oilpalm and Maize (ISOPOM)"
+            },
+            {
+                "id": "19",
+                "type": "Scheme",
+                "name": "Quality Paddy seed Distribution"
+            },
+            {
+                "id": "20",
+                "type": "Scheme",
+                "name": "Reservation for Micro, Small and Medium Enterprises in SIPCOT Industrial Estates"
+            },
+            {
+                "id": "21",
+                "type": "Scheme",
+                "name": "Organizing Block Demonstration through Department and also through TNAU"
+            },
+            {
+                "id": "22",
+                "type": "Scheme",
+                "name": "Generator subsidy"
+            },
+            {
+                "id": "23",
+                "type": "Scheme",
+                "name": "Production of Certified Seeds"
+            },
+            {
+                "id": "24",
+                "type": "Scheme",
+                "name": "Organizing Block demonstration on Polythene mulch Technology in Groundnut"
+            },
+            {
+                "id": "25",
+                "type": "Scheme",
+                "name": "Special capital subsidy for thrust sector enterprises"
+            },
+            {
+                "id": "26",
+                "type": "Scheme",
+                "name": "Distribution of Minikits at free of cost"
+            },
+            {
+                "id": "27",
+                "type": "Scheme",
+                "name": "Rebate on Stamp duty and registration charges for Privately Developed Industrial Estates"
+            },
+            {
+                "id": "28",
+                "type": "Scheme",
+                "name": "Unemployed Youth Employment Generation Programme (UYEGP)"
+            },
+            {
+                "id": "29",
+                "type": "Scheme",
+                "name": "Seed Multiplication Scheme of Paddy, Millets, Pulses, Oilseeds and Cotton"
+            },
+            {
+                "id": "30",
+                "type": "Scheme",
+                "name": "Price Preference for Micro and Small Enterprises in Government purchases"
+            },
+            {
+                "id": "31",
+                "type": "Scheme",
+                "name": "Farmers Training"
+            },
+            {
+                "id": "32",
+                "type": "Scheme",
+                "name": "Farm Production System and micro enterprises - Sponsored By State Govt"
+            },
+            {
+                "id": "33",
+                "type": "Scheme",
+                "name": "Waiver of Earnest Money Deposit for participation in Tenders"
+            },
+            {
+                "id": "34",
+                "type": "Scheme",
+                "name": "Distribution of Certified Seeds of maize"
+            },
+            {
+                "id": "35",
+                "type": "Scheme",
+                "name": "Subsidy on the cost of Patent Registration in India or abroad"
+            },
+            {
+                "id": "36",
+                "type": "Scheme",
+                "name": "Organizing Block Demonstration"
+            },
+            {
+                "id": "37",
+                "type": "Scheme",
+                "name": "Reservation for Micro Enterprises in TANSIDCO Industrial Estates"
+            },
+            {
+                "id": "38",
+                "type": "Scheme",
+                "name": "Reimbursement of hall rent for conducting exhibition by MSME Association"
+            },
+            {
+                "id": "39",
+                "type": "Scheme",
+                "name": "Term loan obtained under NEF scheme of TIIC (Renamed as Micro/Small Enterprises Funding Scheme)"
+            },
+            {
+                "id": "40",
+                "type": "Scheme",
+                "name": "Low Tension power tariff subsidy"
+            },
+            {
+                "id": "41",
+                "type": "Scheme",
+                "name": "Subsidy on the cost of Trade Mark Registration in India or abroad"
+            },
+            {
+                "id": "42",
+                "type": "Scheme",
+                "name": "Farmers Interest Group (FIG)"
+            },
+            {
+                "id": "43",
+                "type": "Scheme",
+                "name": "Pipes carrying water from source to field"
+            },
+            {
+                "id": "44",
+                "type": "Scheme",
+                "name": "Term loan obtained for Technology upgradation/modernisation schemes"
+            },
+            {
+                "id": "45",
+                "type": "Scheme",
+                "name": "Livelihood activities for asset less persons - Sponsored By State Govt"
+            },
+            {
+                "id": "46",
+                "type": "Scheme",
+                "name": "Skill Development Training Schemes and Skill Upgradation Training Schemes"
+            },
+            {
+                "id": "47",
+                "type": "Scheme",
+                "name": "Micro Nutrient spray"
+            },
+            {
+                "id": "48",
+                "type": "Scheme",
+                "name": "Term loan obtained under Credit Guarantee Fund Trust Scheme"
+            },
+            {
+                "id": "49",
+                "type": "Scheme",
+                "name": "Visit of Contract Farming farmers to the Research Stations in Karnataka"
+            },
+            {
+                "id": "50",
+                "type": "Scheme",
+                "name": "Term loan obtained for ISO Certification/R&D under NSICTANSIDCO Consortium"
+            },
+            {
+                "id": "51",
+                "type": "Scheme",
+                "name": "Integrated Pest Management Demonstration cum Training"
+            },
+            {
+                "id": "52",
+                "type": "Scheme",
+                "name": "Stamp duty exemption on mortgaged and pledged documents"
+            },
+            {
+                "id": "53",
+                "type": "Scheme",
+                "name": "Distribution of Gypsum - Oil Seeds"
+            },
+            {
+                "id": "54",
+                "type": "Scheme",
+                "name": "Production of Certified Seeds of Maize"
+            }
+        ],
+        "relationships": [
+            {
+                "source": "1",
+                "target": "31",
+                "type": "relatedTo"
+            },
+            {
+                "source": "2",
+                "target": "7",
+                "type": "relatedTo"
+            },
+            {
+                "source": "3",
+                "target": "8",
+                "type": "relatedTo"
+            },
+            {
+                "source": "4",
+                "target": "12",
+                "type": "relatedTo"
+            },
+            {
+                "source": "5",
+                "target": "45",
+                "type": "relatedTo"
+            },
+            {
+                "source": "6",
+                "target": "27",
+                "type": "relatedTo"
+            },
+            {
+                "source": "10",
+                "target": "1",
+                "type": "relatedTo"
+            },
+            {
+                "source": "11",
+                "target": "17",
+                "type": "relatedTo"
+            },
+            {
+                "source": "15",
+                "target": "11",
+                "type": "relatedTo"
+            },
+            {
+                "source": "18",
+                "target": "2",
+                "type": "relatedTo"
+            },
+            {
+                "source": "19",
+                "target": "34",
+                "type": "relatedTo"
+            },
+            {
+                "source": "20",
+                "target": "14",
+                "type": "relatedTo"
+            },
+            {
+                "source": "23",
+                "target": "17",
+                "type": "relatedTo"
+            },
+            {
+                "source": "30",
+                "target": "20",
+                "type": "relatedTo"
+            },
+            {
+                "source": "33",
+                "target": "6",
+                "type": "relatedTo"
+            },
+            {
+                "source": "35",
+                "target": "28",
+                "type": "relatedTo"
+            },
+            {
+                "source": "36",
+                "target": "1",
+                "type": "relatedTo"
+            },
+            {
+                "source": "41",
+                "target": "35",
+                "type": "relatedTo"
+            },
+            {
+                "source": "42",
+                "target": "1",
+                "type": "relatedTo"
+            },
+            {
+                "source": "50",
+                "target": "39",
+                "type": "relatedTo"
+            },
+            {
+                "source": "51",
+                "target": "5",
+                "type": "relatedTo"
+            }
+        ]
+    }
+]
